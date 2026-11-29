@@ -1,0 +1,10 @@
+## Interface: 11508, 11509, 16001
+## Title: Quest Tree
+## Notes: Displays quest chains as a tree.
+## RequiredDeps: Questie
+## SavedVariables: QuestTreeLog, QuestTreeDebugSnapshot
+
+CampaignTrees.lua
+QuestTreeServices.lua
+QuestTreePanel.lua
+QuestTree.lua
